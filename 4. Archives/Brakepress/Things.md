@@ -1,3 +1,5 @@
+- SKI_OrangePI_Device1 - CarolStream
+- Jetsonskidevice1 - SKI
 # list tunnels
 aws iotsecuretunneling list-tunnels
 
